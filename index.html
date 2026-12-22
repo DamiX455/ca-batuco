@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="robots" content="noindex"><link rel="preload" as="image" href="./chawai.webp"><title>CA Orfebrería · Carolina Alfaro en Batuco</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BIZnPIfM.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BfSerum1.css">
+<meta name="robots" content="noindex"><link rel="preload" as="image" href="./chawai.webp"><title>CA Orfebrería · Carolina Alfaro en Batuco</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-CqGtGpsS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUGqYv8G.css">
 </head>
 <body><header><a href="#inicio" class="logo"><svg viewBox="-22 -22 44 44" aria-hidden="true"></svg><span>Carolina Alfaro<small>Orfebrería</small></span></a>
 <nav><a href="#taller">Explorar 3D</a><a href="#piezas">Piezas listas</a><a href="#encargos">Por encargo</a><a href="#contacto">Contáctanos</a></nav>
@@ -14,17 +14,19 @@
 <div class="lead"><small>Orfebrería de autor &nbsp; / &nbsp; Batuco, Chile</small>
 <div class="lines"><h1>Plata en<br>movimiento.</h1><p>Ágatas naturales y plata 950 en los aros Chawai, inspirados en la trapelacucha mapuche.</p></div>
 <div class="actions"><a class="cta" id="piece" href="#chawai">Ver pieza ↗</a><a class="browse" href="#piezas">Ver colección ↓</a></div></div>
-<div class="controls"><span id="number">01 / 04</span><div class="ticks"></div><span class="scrollword">Desliza para explorar ↓</span><div class="arrows"><button aria-label="Pieza anterior">←</button><button aria-label="Pieza siguiente">→</button></div></div>
+<div class="controls"><span id="number">01 / 04</span><div class="ticks"></div><span class="scrollword">Desliza para separar las piezas ↓</span><div class="arrows"><button aria-label="Pieza anterior">←</button><button aria-label="Pieza siguiente">→</button></div></div>
 </div></section>
 <section class="bench"><div class="benchpin"><img src="./oficio.webp" alt="Escena conceptual de corte de plata en un banco de orfebrería"><div><small>El oficio &nbsp; / &nbsp; Carolina Alfaro</small><h2>El pulso<br><i>de la mano.</i></h2><p>Carolina corta las siluetas de los Chawai con una sierra de mano. Después une cada curva de plata con alambre y pequeñas ágatas.</p><a class="link" href="#taller">Mirar de cerca ↘</a></div><small class="caption">Imagen conceptual</small></div></section>
 <div class="rail"><section id="taller">
-<div class="intro"><small><span id="step">01 / 04</span> &nbsp; · &nbsp; Estudio 360°</small><h2>Cada <i>detalle.</i></h2></div>
+<div class="intro"><small><span id="step">01 / 04</span> &nbsp; · &nbsp; Estudio 360°</small><h2>Pieza por pieza.</h2></div>
 <div class="studio">
-<div class="showroom">
+<div class="workbench"><div class="showroom">
+<div class="axis" aria-hidden="true"><span>360°</span><span>✧</span></div>
 <canvas id="orb" tabindex="0" aria-label="Modelo tridimensional. Arrastra o usa las flechas para girar, más y menos para acercar o alejar."></canvas>
 <div id="compare" hidden><img alt="Acabado conceptual en Blender"><img alt="Boceto digital del modelo"><input type="range" value="47" aria-label="Proporción de boceto y acabado"><span>Boceto</span><span>Acabado</span></div>
-<div id="tools"><select aria-label="Ángulo de la joya"><option value="home">Perspectiva</option><option value="front">Frente</option><option value="back">Reverso</option><option value="left">Izquierda</option><option value="right">Derecha</option><option value="top">Arriba</option><option value="bottom">Abajo</option></select><button aria-label="Alejar">−</button><button aria-label="Acercar">＋</button><button aria-label="Restablecer vista">↺</button></div>
 <p id="load" role="status"></p></div>
+<div class="instruments"><div id="tools"><select aria-label="Ángulo de la joya"><option value="home">Perspectiva</option><option value="front">Frente</option><option value="back">Reverso</option><option value="left">Izquierda</option><option value="right">Derecha</option><option value="top">Arriba</option><option value="bottom">Abajo</option></select><button aria-label="Alejar">−</button><button aria-label="Acercar">＋</button><button aria-label="Restablecer vista">↺</button></div>
+<label class="separate"><span>Montada</span><input id="separation" type="range" min="0" max="100" value="0" aria-label="Separación de los componentes"><span>Despiece</span></label></div></div>
 <div class="details"><div class="picker"></div><h3 id="modelName"></h3><p id="story"></p>
 <div class="modes"><button id="spin" aria-pressed="true">Girar en 3D</button><button id="pencil" aria-pressed="false">Boceto y acabado</button></div>
 <p id="hint">Arrastra para girar. Pellizca para acercar.</p><a class="cta" id="detail">Ver ficha</a><p class="fine">Recreaciones digitales. Las dimensiones y las caras sin referencia son aproximadas.</p></div>
